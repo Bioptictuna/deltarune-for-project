@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deltarune Website - Worlds</title>
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>The Worlds of Deltarune</h1>
+
+    <p>
+        Deltarune takes place in many different locations.
+        However, they are all usually written under two different sections.
+		Light and Dark.
+    </p>
+
+    <h2>Website Navigation</h2>
+
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="characters.html">Characters</a> |
+        <a href="worlds.html">Worlds</a>
+    </p>
+
+    <h2>The Light World</h2>
+
+    <p>
+        This is where everything is normal. Daily lives go on without any abnormalities.
+		No crazy adventures. Just a normal world like ours.
+    </p>
+
+    <h2>The Dark World</h2>
+	<img src="images/darkworld.jpg" alt="A location in the Dark World">
+    <p>
+        The Dark Worlds are where adventures take place. The darkness allows objects to become sentient, with their
+		own personalities and strengths. Every dark fountain opens a new world to explore.
+    </p>
+
+    <h2>Castle Town</h2>
+
+    <p>
+        Castle Town is the kingdom that Ralsei is prince of. A small place for lightners and darkners alike to seek
+		refuge. Shops exist here, with a cafe, bakery, and even a dojo to practice your fighting.
+    </p>
+
+    <h2>Visitor Feedback</h2>
+
+    <p>
+        What do you think about Deltarune?
+        Use the form below to share your opinion.
+    </p>
+
+    <form id="feedbackForm">
+
+        <label for="visitorName">Your Name:</label>
+        <br>
+        <input type="text" id="visitorName" name="visitorName" required>
+
+        <br><br>
+
+        <label for="favoriteWorld">Favorite World:</label>
+        <br>
+        <select id="favoriteWorld" name="favoriteWorld">
+            <option value="Light World">Light World</option>
+            <option value="Dark World">Dark World</option>
+            <option value="Castle Town">Castle Town</option>
+        </select>
+
+        <br><br>
+
+        <label for="comments">Your Comments:</label>
+        <br>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+
+    </form>
+
+    <p id="formMessage"></p>
+<script src="js/script.js"></script>
+</body>
+</html>
